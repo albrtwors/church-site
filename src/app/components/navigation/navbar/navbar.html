@@ -5,9 +5,10 @@
         <!-- Menú en escritorio -->
         <ul class="hidden lg:items-center lg:flex space-x-4 font-semibold text-gray-700">
             <app-link-template link="/" divToArrive="Bienvenido" text="Bienvenido"></app-link-template>
-            <app-link-template link="/" divToArrive="Conoce nuestra familia en Cristo"
-                text="Conoce nuestra familia"></app-link-template>
-            <app-link-template link="/" divToArrive="¿Quiénes somos?" text="¿Quiénes somos?"></app-link-template>
+            <app-link-template link="/" divToArrive="Quienes somos?" text="Conoce nuestra familia"></app-link-template>
+            <app-link-template link="/" divToArrive="Nuestra historia" text="¿Quiénes somos?"></app-link-template>
+            <app-link-template link="/" divToArrive="actividades" text="Actividades"></app-link-template>
+            <app-link-template link="/" divToArrive="ubicacion" text="Dónde estamos?"></app-link-template>
             <a routerLink="/" fragment="Contactanos">
                 <button
                     class="bg-blue-900 text-white font-bold py-2 px-6 rounded-lg hover:opacity-80 transition-all cursor-pointer">
@@ -28,10 +29,10 @@
     <!-- Links en móvil -->
     <div *ngIf="isExpanded()"
         class="mt-3 animate-slide-enter flex flex-col gap-2 bg-gray-50 p-3 rounded-lg shadow-inner">
-        <a routerLink="/" fragment="Bienvenido"
-            class="block px-3 py-2 rounded hover:bg-gray-100 transition">Bienvenido</a>
-        <a href="#" class="block px-3 py-2 rounded hover:bg-gray-100 transition">Link 1</a>
-        <a href="#" class="block px-3 py-2 rounded hover:bg-gray-100 transition">Link 2</a>
-        <a href="#" class="block px-3 py-2 rounded hover:bg-gray-100 transition">Link 3</a>
+        <app-link-template link="/" divToArrive="Bienvenido" text="Bienvenido"></app-link-template>
+        <app-link-template link="/" divToArrive="Quienes somos?" text="Conoce nuestra familia"></app-link-template>
+        <app-link-template link="/" divToArrive="Nuestra historia" text="¿Quiénes somos?"></app-link-template>
+        <app-link-template link="/" divToArrive="actividades" text="Actividades"></app-link-template>
+        <app-link-template link="/" divToArrive="ubicacion" text="Dónde estamos?"></app-link-template>
     </div>
 </nav>

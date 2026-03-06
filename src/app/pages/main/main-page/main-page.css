@@ -1,0 +1,26 @@
+.animate-slide {
+    animation: slide-animation 0.5s
+}
+
+.animate-slide-delay-02 {
+    animation: slide-animation 0.5s;
+    animation-delay: 0.2;
+
+
+}
+
+@keyframes slide-animation {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+
+html {
+    scroll-behavior: smooth;
+}

@@ -1,0 +1,37 @@
+<nav
+    class="lg:fixed top-4 left-4 right-4 z-50 bg-white shadow-lg rounded-lg flex flex-col w-full p-4 max-w-7xl mx-auto">
+    <div class="flex items-center justify-between">
+        <h2 class="text-2xl font-bold text-gray-800">CCPLF</h2>
+        <!-- Menú en escritorio -->
+        <ul class="hidden lg:items-center lg:flex space-x-4 font-semibold text-gray-700">
+            <app-link-template link="/" divToArrive="Bienvenido" text="Bienvenido"></app-link-template>
+            <app-link-template link="/" divToArrive="Conoce nuestra familia en Cristo"
+                text="Conoce nuestra familia"></app-link-template>
+            <app-link-template link="/" divToArrive="¿Quiénes somos?" text="¿Quiénes somos?"></app-link-template>
+            <a routerLink="/" fragment="Contactanos">
+                <button
+                    class="bg-blue-900 text-white font-bold py-2 px-6 rounded-lg hover:opacity-80 transition-all cursor-pointer">
+                    Contáctanos
+                </button>
+            </a>
+        </ul>
+        <!-- Menú en móvil -->
+        <div class="lg:hidden flex items-center">
+            <button (click)="isExpanded.set(!isExpanded())"
+                class="p-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition transform"
+                [class.rotate-180]="isExpanded()">
+                <fa-icon size="xl" [icon]="faArrowCircleDown"></fa-icon>
+            </button>
+        </div>
+    </div>
+
+    <!-- Links en móvil -->
+    <div *ngIf="isExpanded()"
+        class="mt-3 animate-slide-enter flex flex-col gap-2 bg-gray-50 p-3 rounded-lg shadow-inner">
+        <a routerLink="/" fragment="Bienvenido"
+            class="block px-3 py-2 rounded hover:bg-gray-100 transition">Bienvenido</a>
+        <a href="#" class="block px-3 py-2 rounded hover:bg-gray-100 transition">Link 1</a>
+        <a href="#" class="block px-3 py-2 rounded hover:bg-gray-100 transition">Link 2</a>
+        <a href="#" class="block px-3 py-2 rounded hover:bg-gray-100 transition">Link 3</a>
+    </div>
+</nav>
